@@ -1,27 +1,27 @@
 {
   "commits": [
     {
-      "repo": "CrewAI",
-      "date": "2026-11-06",
-      "message": "Add submission.txt"
+      "repo": "focusflow",
+      "date": "2026-12-11",
+      "message": "docs: record what was built and checked, and what was not"
     },
     {
-      "repo": "CrewAI",
-      "date": "2026-10-24",
-      "message": "Add the live deployment link to the README"
+      "repo": "focusflow",
+      "date": "2026-12-11",
+      "message": "Merge feat/retention"
     },
     {
-      "repo": "CrewAI",
-      "date": "2026-10-24",
-      "message": "Add CrewAI agents, requirements and README"
+      "repo": "focusflow",
+      "date": "2026-12-11",
+      "message": "feat: raise the retention target towards the exam date"
     },
     {
-      "repo": "CAIRN",
-      "date": "2026-10-02",
-      "message": "Update the test count in the README"
+      "repo": "focusflow",
+      "date": "2026-12-11",
+      "message": "Merge feat/confidence"
     }
   ],
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-11",
   "codeforces": {
     "rating": 844,
     "max_rating": 844,
@@ -37,6 +37,7 @@
     ]
   },
   "days": {
+    "2026-12-11": 40,
     "2026-11-06": 1,
     "2026-10-24": 2,
     "2026-10-02": 7,
