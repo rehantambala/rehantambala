@@ -2,26 +2,26 @@
   "commits": [
     {
       "repo": "focusflow",
-      "date": "2026-12-11",
-      "message": "docs: record what was built and checked, and what was not"
+      "date": "2026-12-12",
+      "message": "Merge feat/planner-app"
     },
     {
       "repo": "focusflow",
-      "date": "2026-12-11",
-      "message": "Merge feat/retention"
+      "date": "2026-12-12",
+      "message": "docs: record the planner, Analyst and heatmap checks"
     },
     {
       "repo": "focusflow",
-      "date": "2026-12-11",
-      "message": "feat: raise the retention target towards the exam date"
+      "date": "2026-12-12",
+      "message": "feat: show accuracy by chapter in the heatmap"
     },
     {
       "repo": "focusflow",
-      "date": "2026-12-11",
-      "message": "Merge feat/confidence"
+      "date": "2026-12-12",
+      "message": "feat: analyse stored answers in code and drop the agent chat"
     }
   ],
-  "refreshed": "2026-12-11",
+  "refreshed": "2026-12-12",
   "codeforces": {
     "rating": 844,
     "max_rating": 844,
@@ -37,6 +37,7 @@
     ]
   },
   "days": {
+    "2026-12-12": 41,
     "2026-12-11": 40,
     "2026-11-06": 1,
     "2026-10-24": 2,
