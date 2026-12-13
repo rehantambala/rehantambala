@@ -2,26 +2,26 @@
   "commits": [
     {
       "repo": "focusflow",
-      "date": "2026-12-12",
-      "message": "Merge feat/planner-app"
+      "date": "2026-12-13",
+      "message": "Remove the CI key variable, which the tests do not read"
     },
     {
       "repo": "focusflow",
-      "date": "2026-12-12",
-      "message": "docs: record the planner, Analyst and heatmap checks"
+      "date": "2026-12-13",
+      "message": "Give the agents tests a placeholder API key, as production now requires one"
     },
     {
       "repo": "focusflow",
-      "date": "2026-12-12",
-      "message": "feat: show accuracy by chapter in the heatmap"
+      "date": "2026-12-13",
+      "message": "Set GEMINI_API_KEY for CI environment"
     },
     {
-      "repo": "focusflow",
-      "date": "2026-12-12",
-      "message": "feat: analyse stored answers in code and drop the agent chat"
+      "repo": "CrewAI",
+      "date": "2026-12-13",
+      "message": "Add MIT License to the project"
     }
   ],
-  "refreshed": "2026-12-12",
+  "refreshed": "2026-12-13",
   "codeforces": {
     "rating": 844,
     "max_rating": 844,
@@ -37,13 +37,14 @@
     ]
   },
   "days": {
-    "2026-12-12": 41,
-    "2026-12-11": 40,
+    "2026-12-13": 6,
+    "2026-12-12": 88,
+    "2026-12-11": 9,
     "2026-11-06": 1,
     "2026-10-24": 2,
     "2026-10-02": 7,
+    "2026-09-28": 24,
     "2026-10-01": 9,
-    "2026-09-30": 5,
-    "2026-09-28": 24
+    "2026-09-30": 5
   }
 }
