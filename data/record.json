@@ -2,26 +2,26 @@
   "commits": [
     {
       "repo": "focusflow",
-      "date": "2026-12-13",
-      "message": "Remove the CI key variable, which the tests do not read"
+      "date": "2026-12-23",
+      "message": "Merge remote-tracking branch 'origin/main'"
     },
     {
       "repo": "focusflow",
-      "date": "2026-12-13",
-      "message": "Give the agents tests a placeholder API key, as production now requires one"
+      "date": "2026-12-23",
+      "message": "Show the eight weakest chapters first with an option to show all"
     },
     {
       "repo": "focusflow",
-      "date": "2026-12-13",
-      "message": "Set GEMINI_API_KEY for CI environment"
+      "date": "2026-12-23",
+      "message": "Give each exam its own Progress screen"
     },
     {
-      "repo": "CrewAI",
-      "date": "2026-12-13",
-      "message": "Add MIT License to the project"
+      "repo": "focusflow",
+      "date": "2026-12-23",
+      "message": "Show only the current exam's mock test in the exam summary route"
     }
   ],
-  "refreshed": "2026-12-23",
+  "refreshed": "2026-12-24",
   "codeforces": {
     "rating": 844,
     "max_rating": 844,
@@ -37,13 +37,17 @@
     ]
   },
   "days": {
-    "2026-12-13": 6,
-    "2026-12-12": 88,
-    "2026-12-11": 9,
+    "2026-12-23": 7,
+    "2026-12-22": 24,
+    "2026-12-21": 12,
+    "2026-12-20": 15,
+    "2026-12-17": 6,
+    "2026-12-16": 11,
+    "2026-12-13": 24,
+    "2026-12-12": 4,
     "2026-11-06": 1,
     "2026-10-24": 2,
     "2026-10-02": 7,
-    "2026-10-01": 9,
-    "2026-09-30": 5
+    "2026-10-01": 9
   }
 }
