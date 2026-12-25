@@ -21,7 +21,7 @@
       "message": "Show only the current exam's mock test in the exam summary route"
     }
   ],
-  "refreshed": "2026-12-24",
+  "refreshed": "2026-12-25",
   "codeforces": {
     "rating": 844,
     "max_rating": 844,
@@ -47,7 +47,6 @@
     "2026-12-12": 4,
     "2026-11-06": 1,
     "2026-10-24": 2,
-    "2026-10-02": 7,
-    "2026-10-01": 9
+    "2026-10-02": 7
   }
 }
